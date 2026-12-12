@@ -1,0 +1,164 @@
+{
+ "modelos": {
+  "glorys": {
+   "ok": true,
+   "filas_nuevas": 3,
+   "filas": 468,
+   "desde": "2025-07-17 00:00:00",
+   "hasta": "2026-10-27 00:00:00",
+   "segundos": 6.7,
+   "metodo": "vecino_mar",
+   "distancia_km": 4.0,
+   "celda": [
+    -37.0,
+    -73.1667
+   ],
+   "dataset": "cmems_mod_glo_phy_my_0.083deg_P1D-m"
+  },
+  "mfwam": {
+   "ok": true,
+   "filas_nuevas": 113,
+   "filas": 4177,
+   "desde": "2025-07-17 00:00:00",
+   "hasta": "2026-12-21 00:00:00",
+   "segundos": 7.0,
+   "metodo": "vecino_mar",
+   "distancia_km": 9.3,
+   "celda": [
+    -37.0,
+    -73.25
+   ],
+   "dataset": "cmems_mod_glo_wav_anfc_0.083deg_PT3H-i"
+  },
+  "ecmwf_wam": {
+   "ok": true,
+   "filas_nuevas": 384,
+   "filas": 12576,
+   "desde": "2025-07-17 00:00:00",
+   "hasta": "2026-12-22 23:00:00",
+   "segundos": 0.6,
+   "metodo": "servidor",
+   "celda": [
+    -37.0,
+    -73.25
+   ],
+   "dataset": "Open-Meteo ecmwf_wam025",
+   "distancia_km": 9.3
+  },
+  "gfswave": {
+   "ok": true,
+   "filas_nuevas": 384,
+   "filas": 12576,
+   "desde": "2025-07-17 00:00:00",
+   "hasta": "2026-12-22 23:00:00",
+   "segundos": 0.6,
+   "metodo": "servidor",
+   "celda": [
+    -37.0,
+    -73.25
+   ],
+   "dataset": "Open-Meteo ncep_gfswave025",
+   "distancia_km": 9.3
+  },
+  "gwam": {
+   "ok": true,
+   "filas_nuevas": 285,
+   "filas": 12477,
+   "desde": "2025-07-17 00:00:00",
+   "hasta": "2026-12-18 20:00:00",
+   "segundos": 0.6,
+   "metodo": "servidor",
+   "celda": [
+    -37.0,
+    -73.25
+   ],
+   "dataset": "Open-Meteo dwd_gwam",
+   "distancia_km": 9.3
+  },
+  "rtofs": {
+   "ok": true,
+   "filas_nuevas": 52,
+   "filas": 668,
+   "desde": "2026-09-21 03:00:00",
+   "hasta": "2026-12-16 00:00:00",
+   "segundos": 76.2,
+   "metodo": "vecino_mar",
+   "distancia_km": 4.0,
+   "celda": [
+    -37.0342,
+    -73.2
+   ],
+   "dataset": "rtofs_glo_2ds_*_diag.nc (barotrópica)",
+   "corrida": "2026-12-11 00z"
+  },
+  "espc": {
+   "ok": true,
+   "filas_nuevas": 121,
+   "filas": 650,
+   "desde": "2026-09-25 12:00:00",
+   "hasta": "2026-12-17 12:00:00",
+   "segundos": 49.8,
+   "metodo": "vecino_mar",
+   "distancia_km": 4.0,
+   "celda": [
+    -37.04,
+    -73.2
+   ],
+   "dataset": "FMRC_ESPC-D-V02_uv3z (best)",
+   "corrida": "2026-12-09 12:00:00"
+  },
+  "glo12": {
+   "ok": true,
+   "filas_nuevas": 334,
+   "filas": 12528,
+   "desde": "2025-07-17 00:00:00",
+   "hasta": "2026-12-20 23:00:00",
+   "segundos": 7.3,
+   "metodo": "vecino_mar",
+   "distancia_km": 4.0,
+   "celda": [
+    -37.0,
+    -73.1667
+   ],
+   "dataset": "cmems_mod_glo_phy_anfc_0.083deg_PT1H-m"
+  },
+  "glo12_total": {
+   "ok": true,
+   "filas_nuevas": 334,
+   "filas": 12528,
+   "desde": "2025-07-17 00:00:00",
+   "hasta": "2026-12-20 23:00:00",
+   "segundos": 6.5,
+   "metodo": "vecino_mar",
+   "distancia_km": 4.0,
+   "celda": [
+    -37.0,
+    -73.1667
+   ],
+   "dataset": "cmems_mod_glo_phy_anfc_merged-uv_PT1H-i"
+  }
+ },
+ "boya": {
+  "lecturas": 23874,
+  "horas": 11942,
+  "anulados_qc": {
+   "hs": 0,
+   "tp": 0,
+   "tm": 0,
+   "dp": 0,
+   "dm": 0,
+   "rapidez": 572,
+   "rumbo": 0,
+   "viento": 0,
+   "viento_dir": 0,
+   "rafaga": 0
+  },
+  "ultimo": "2026-12-12 11:00:00",
+  "posicion": {
+   "lat": -37.0347667,
+   "lon": -73.1549333,
+   "timestamp": "2026-12-12 10:55:00"
+  },
+  "actualizado": "2026-12-12 11:01:24.155196"
+ }
+}
