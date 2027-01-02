@@ -1,0 +1,11 @@
+{
+ "metodo": "vecino_mar",
+ "distancia_km": 4.0,
+ "celda": [
+  -37.04,
+  -73.2
+ ],
+ "dataset": "FMRC_ESPC-D-V02_uv3z (best)",
+ "corrida": "2026-12-29 12:00:00",
+ "actualizado": "2027-01-01 17:42:25.367334"
+}
